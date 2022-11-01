@@ -1,5 +1,4 @@
-# [A](https://www.w3schools.com/tags/tag_a.asp)
-Represents an HTML a element;
+Represents an HTML [A](https://www.w3schools.com/tags/tag_a.asp) element;
 Defines a hyperlink
 
 ## General Attributes
