@@ -3,7 +3,7 @@ Welcome to the HTMLTagLib wiki!
 # htmltaglib module
 
 
-* Element (Base Class)
+* [Element](/micahhanevich/HTMLTagLib/wiki/Element) (Base Class)
 * [A](/micahhanevich/HTMLTagLib/wiki/A)
 * Abbr
 * Address
