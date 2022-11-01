@@ -4,7 +4,7 @@ Welcome to the HTMLTagLib wiki!
 
 
 * Element (Base Class)
-* A
+* [A](/A)
 * Abbr
 * Address
 * Area
