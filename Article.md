@@ -1,4 +1,4 @@
-Represents an HTML [article](https://www.w3schools.com/tags/tag_article.asp) element; Defines an article.
+Represents an HTML [Article](https://www.w3schools.com/tags/tag_article.asp) element; Defines an article.
 
 ## General Attributes
 |Attribute|Type|Description|
