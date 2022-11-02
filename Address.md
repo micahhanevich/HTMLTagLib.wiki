@@ -1,4 +1,4 @@
-Represents an HTML Address element; Defines contact information for the author/owner of a document.
+Represents an HTML [Address](https://www.w3schools.com/tags/tag_address.asp) element; Defines contact information for the author/owner of a document.
 
 ## General Attributes
 |Attribute|Type|Description|
