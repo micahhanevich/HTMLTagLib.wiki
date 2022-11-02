@@ -1,4 +1,4 @@
-Represents an HTML [abbr](https://www.w3schools.com/tags/tag_abbr.asp) element; Defines an abbreviation or an acronym
+Represents an HTML [Abbr](https://www.w3schools.com/tags/tag_abbr.asp) element; Defines an abbreviation or an acronym
 
 ## General Attributes
 |Attribute|Type|Description|
