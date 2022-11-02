@@ -1,6 +1,8 @@
-Represents a generic HTML element. Used to make dynamic page generation in-code easily applicable to a ``bottle`` webpage. Used as the base class for more advanced / specialized objects of this type.
+Represents a generic HTML element. Used to make dynamic page generation in-code easily applicable to a [bottle](https://bottlepy.org/docs/dev/) webpage. Used as the base class for more advanced / specialized objects of this type.
 
 ## General Attributes
+
+All Attributes here are inherited by all HTML Tag Classes in this library. ``tag`` and ``end_tag`` are handled silently in the background for each Object, while ``attr`` and ``html`` are general override options available to users.
 
 |Attribute|Type|Description|
 |------|------------|---|
@@ -10,6 +12,8 @@ Represents a generic HTML element. Used to make dynamic page generation in-code 
 |end_tag|Bool|Whether to generate a terminating tag. Ex: \</div> (default: True)|
 
 ## Methods
+
+All Methods here are inherited by all HTML Tag Classes in this library.
 
 |Method|Params|ReturnType|Description|
 |--------------|--|--------|--|
