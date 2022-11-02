@@ -5,9 +5,9 @@ Welcome to the HTMLTagLib wiki!
 ## Classes
 * [Element](/micahhanevich/HTMLTagLib/wiki/Element) (Base Class)
 * [A](/micahhanevich/HTMLTagLib/wiki/A)
-* Abbr
-* Address
-* Area
+* [Abbr](/micahhanevich/HTMLTagLib/wiki/Abbr)
+* [Address](/micahhanevich/HTMLTagLib/wiki/Address)
+* [Area](/micahhanevich/HTMLTagLib/wiki/Area)
 * Article
 * Aside
 * Audio
