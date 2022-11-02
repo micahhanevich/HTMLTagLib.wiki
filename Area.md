@@ -1,4 +1,4 @@
-Represents an HTML Area element; Defines an area inside an image map.
+Represents an HTML [Area](https://www.w3schools.com/tags/tag_area.asp) element; Defines an area inside an image map.
 
 ## General Attributes
 |Attribute|Type|Description|
